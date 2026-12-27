@@ -4,6 +4,8 @@
 
 **Tap-to-pay for the real world, settled on Monad.**
 
+🥇 **1st place, Monad Hackathon at the University of Oregon**
+
 An Apple-Wallet-style iPhone wallet taps a Mac point of sale to pay in MON on Monad testnet.<br>
 Approved the moment the block is proposed. Final in under a second.
 
